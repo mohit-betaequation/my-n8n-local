@@ -1,0 +1,5 @@
+postgres_data
+n8n_data/nodes/
+n8n_data/crash.journal
+n8n_data/n8nEventLog-1.log
+n8n_data/n8nEventLog.log
